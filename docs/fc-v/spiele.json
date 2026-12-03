@@ -2,19 +2,6 @@
   "kalender": "FC Viktoria Berlin",
   "spiele": [
     {
-      "datum": "2026-07-05",
-      "anstoss": "14:00",
-      "treffen": "13:00",
-      "heim": "1.FFC Turbine Potsdam",
-      "gast": "Viktoria Berlin",
-      "heimspiel": false,
-      "gegner": "1.FFC Turbine Potsdam",
-      "wettbewerb": "Freundschaftsspiele",
-      "ort": "",
-      "abgesagt": false,
-      "link": "https://www.fussball.de/spiel/1ffc-turbine-potsdam-viktoria-berlin/-/spiel/031BR5LVDG000000VS5489BTVUS470OH"
-    },
-    {
       "datum": "2026-07-12",
       "anstoss": "13:00",
       "treffen": "12:00",
