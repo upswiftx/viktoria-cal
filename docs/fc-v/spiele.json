@@ -275,6 +275,19 @@
       "link": "https://www.fussball.de/spiel/vfl-bochum-1848-viktoria-berlin/-/spiel/031E0EQVKK000000VS5489BTVUS470OH"
     },
     {
+      "datum": "2027-01-09",
+      "anstoss": "14:00",
+      "treffen": "13:00",
+      "heim": "Viktoria Berlin",
+      "gast": "Hamburger SV",
+      "heimspiel": true,
+      "gegner": "Hamburger SV",
+      "wettbewerb": "Freundschaftsspiele",
+      "ort": "",
+      "abgesagt": true,
+      "link": "https://www.fussball.de/spiel/viktoria-berlin-hamburger-sv/-/spiel/032UVKH68O000000VS5489BUVSA3K24A"
+    },
+    {
       "datum": "2027-01-31",
       "anstoss": "14:00",
       "treffen": "13:00",
