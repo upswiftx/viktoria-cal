@@ -2,19 +2,6 @@
   "kalender": "FC Viktoria Berlin",
   "spiele": [
     {
-      "datum": "2026-07-12",
-      "anstoss": "13:00",
-      "treffen": "12:00",
-      "heim": "FC Carl Zeiss Jena",
-      "gast": "Viktoria Berlin",
-      "heimspiel": false,
-      "gegner": "FC Carl Zeiss Jena",
-      "wettbewerb": "Freundschaftsspiele",
-      "ort": "",
-      "abgesagt": false,
-      "link": "https://www.fussball.de/spiel/fc-carl-zeiss-jena-viktoria-berlin/-/spiel/0318J9C56G000000VS5489BUVV628VP4"
-    },
-    {
       "datum": "2026-07-19",
       "anstoss": "15:00",
       "treffen": "14:00",
