@@ -2,19 +2,6 @@
   "kalender": "FC Viktoria Berlin",
   "spiele": [
     {
-      "datum": "2026-07-19",
-      "anstoss": "15:00",
-      "treffen": "14:00",
-      "heim": "Hertha BSC",
-      "gast": "Viktoria Berlin",
-      "heimspiel": false,
-      "gegner": "Hertha BSC",
-      "wettbewerb": "Freundschaftsspiele",
-      "ort": "",
-      "abgesagt": false,
-      "link": "https://www.fussball.de/spiel/hertha-bsc-viktoria-berlin/-/spiel/031E64F5L4000000VS5489BUVUR5FS5A"
-    },
-    {
       "datum": "2026-07-26",
       "anstoss": "14:00",
       "treffen": "13:00",
