@@ -2,19 +2,6 @@
   "kalender": "FC Viktoria Berlin",
   "spiele": [
     {
-      "datum": "2026-07-26",
-      "anstoss": "14:00",
-      "treffen": "13:00",
-      "heim": "Eintracht Frankfurt II",
-      "gast": "Viktoria Berlin",
-      "heimspiel": false,
-      "gegner": "Eintracht Frankfurt II",
-      "wettbewerb": "Freundschaftsspiele",
-      "ort": "",
-      "abgesagt": false,
-      "link": "https://www.fussball.de/spiel/eintracht-frankfurt-ii-viktoria-berlin/-/spiel/031F0K6678000000VS5489BTVUS470OH"
-    },
-    {
       "datum": "2026-08-02",
       "anstoss": "14:00",
       "treffen": "13:00",
@@ -260,6 +247,19 @@
       "ort": "",
       "abgesagt": true,
       "link": "https://www.fussball.de/spiel/viktoria-berlin-hamburger-sv/-/spiel/032UVKH68O000000VS5489BUVSA3K24A"
+    },
+    {
+      "datum": "2027-01-23",
+      "anstoss": "14:00",
+      "treffen": "13:00",
+      "heim": "Viktoria Berlin",
+      "gast": "SK Slavia Prag",
+      "heimspiel": true,
+      "gegner": "SK Slavia Prag",
+      "wettbewerb": "Freundschaftsspiele",
+      "ort": "Kunstrasenplatz, Sportpark Ostra Platz 21 Kunstrasen, Pieschener Allee 21, 01067 Dresden",
+      "abgesagt": false,
+      "link": "https://www.fussball.de/spiel/viktoria-berlin-sk-slavia-prag/-/spiel/0333KDCTFK000000VS5489BTVUE3G84H"
     },
     {
       "datum": "2027-01-31",
