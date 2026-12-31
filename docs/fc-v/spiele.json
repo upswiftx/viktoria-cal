@@ -2,19 +2,6 @@
   "kalender": "FC Viktoria Berlin",
   "spiele": [
     {
-      "datum": "2026-08-02",
-      "anstoss": "14:00",
-      "treffen": "13:00",
-      "heim": "TSG 1899 Hoffenheim II",
-      "gast": "Viktoria Berlin",
-      "heimspiel": false,
-      "gegner": "TSG 1899 Hoffenheim II",
-      "wettbewerb": "2.Bundesliga",
-      "ort": "",
-      "abgesagt": false,
-      "link": "https://www.fussball.de/spiel/tsg-hoffenheim-u20-2-viktoria-berlin/-/spiel/031E0EQRTK000000VS5489BTVUS470OH"
-    },
-    {
       "datum": "2026-08-09",
       "anstoss": "14:00",
       "treffen": "13:00",
